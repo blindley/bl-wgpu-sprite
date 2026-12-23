@@ -1,0 +1,20 @@
+[package]
+name = "bl-wgpu-sprite"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+description = "Instanced 2D sprite rendering for wgpu"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/blindley/bl-wgpu-sprite"
+keywords = ["wgpu", "sprite", "2d", "rendering", "gamedev"]
+categories = ["graphics", "rendering", "game-development"]
+readme = "README.md"
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+glam = { version = "0.34", features = ["bytemuck"] }
+wgpu = "30"
+
+[dev-dependencies]
+pollster = "0.4"
+winit = "0.30"
